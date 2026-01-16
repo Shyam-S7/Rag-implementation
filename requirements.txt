@@ -1,0 +1,10 @@
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-chroma
+langchain_groq
+langchain
+pypdf
+python-dotenv
+pandas
+numpy
